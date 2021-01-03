@@ -40,3 +40,11 @@ A collection numerical solutions of Ordinary Differential Equations (ODEs)
   - Riemann Sums
     - Riemann's LP, RP, and MP rules
       - Calculate left-point, right-point, and mid-point Riemann sums
+
+### Monte Carlo Integration
+  Non-deterministic, probability-based integration methods
+  - MC_Simple
+    - A bare-bones template for Monte Carlo integration.
+  - MC_Pi_Approximation
+    - A method for approximating pi using Monte Carlo integration.
+Placeholder dot
