@@ -1,14 +1,12 @@
 Welcome to the Numerical_Methods wiki! Here is a sorted list of the algorithms currently included in this repository:
 
-### CS Preliminary
+### Preliminaries
 
-A collection of programs that demonstrate how computers store numbers and detect/correct errors in transmitted data. It is important to understand how floating-point numbers are represented in computer memory because this knowledge can provide insight into the cause of rounding errors and so-called 'catastrophic cancellation'. 
-  - ECC_FEC
-    - Forward Error Correction by parity checking
-      - Show how a FEC scheme called 'parity checking' can detect and correct errors in transmitted data
-  - Binary Multiplication
-    - Booth's Algorithm
-      - Demonstrate Booth's Algorithm of binary multiplication, including printing the result at each iteration to show how values are shifted.
+A collection of scripts that demonstrate prerequisite knowledge, such as using a Computer Algebra System (CAS) and using PyPlot to generate visual results. 
+  - Plotting
+    - PyPlot_Plotting_Functions
+      - A Python script demonstrating how the PyPlot library can be used to provide visual insights into a problem or solution. This script covers 2D plotting with functions and bar charts.
+
 
 ### ODEs
 
@@ -47,4 +45,13 @@ A collection numerical solutions of Ordinary Differential Equations (ODEs)
     - A bare-bones template for Monte Carlo integration.
   - MC_Pi_Approximation
     - A method for approximating pi using Monte Carlo integration.
-Placeholder dot
+
+### Extras
+
+A collection of extra algorithms. Most of these "may or may not" be covered in a standard Numerical Analysis class, but provide interesting insight into how computers handle numbers. 
+  - ECC_FEC
+    - Forward Error Correction by parity checking
+      - Show how a FEC scheme called 'parity checking' can detect and correct errors in transmitted data
+  - Binary Multiplication
+    - Booth's Algorithm
+      - Demonstrate Booth's Algorithm of binary multiplication, including printing the result at each iteration to show how values are shifted.
