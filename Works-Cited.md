@@ -1,6 +1,8 @@
 ## Works cited
 
-The Kincaid and Cheney text on Numerical Computing was the main reference source for this repository. It would serve as an excellent companion to the code presented here. It is cited formally as:
+### Textbooks and Literature
+
+The Kincaid and Cheney text on Numerical Computing was the main reference source for this repository. It would serve as an excellent companion to the code presented here.
 
 Cheney, Ward, and David Kincaid. *Numerical Mathematics and Computing*. 7th ed., Brooks/Cole, 2008. 
 
@@ -11,3 +13,7 @@ Constanda, Christian. *Differential Equations: A Primer for Scientists and Engin
   
 Beltrami, Edward. *Mathematics for Dynamic Modelling*. 2nd ed., Academic Press, 1998.
   - Used to derive many of the "real-world examples" presented in this repository.
+
+### Sofware
+
+The MatPlotLib library has been utilized extensively for our Python scripts.
